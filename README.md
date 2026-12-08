@@ -89,27 +89,58 @@ Notebook có sử dụng `preprocessing.py` và tệp CSV dữ liệu. Vì vậy
 
 ## 5. Cài đặt và chạy dự án
 
-Notebook của nhóm được chạy bằng **Python 3.14.0**. Các thư viện cần thiết được liệt kê trong `requirements.txt`.
+Notebook của nhóm được thực nghiệm với **Python 3.14.0**. Các thư viện cần thiết được liệt kê trong `requirements.txt`. Hướng dẫn dưới đây áp dụng cho Windows, macOS và Linux; không yêu cầu tạo môi trường ảo.
 
 ### Bước 1: Clone repository
+
+Mở Terminal (macOS/Linux) hoặc PowerShell/Terminal (Windows), sau đó chạy:
 
 ```bash
 git clone <URL_REPOSITORY>
 cd <TEN_THU_MUC_REPOSITORY>
 ```
 
-Thay `<URL_REPOSITORY>` bằng URL repository của nhóm và `<TEN_THU_MUC_REPOSITORY>` bằng tên thư mục tương ứng.
+Thay `<URL_REPOSITORY>` bằng URL repository của nhóm và `<TEN_THU_MUC_REPOSITORY>` bằng tên thư mục sau khi clone.
 
-### Bước 2: Cài đặt thư viện
+### Bước 2: Kiểm tra Python
 
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+- **Windows:**
 
-### Bước 3: Chạy notebook
+  ```powershell
+  py --version
+  ```
 
-Mở `FINAL_NOTEBOOK.ipynb` bằng Jupyter Notebook, JupyterLab hoặc VS Code. Chọn kernel Python đã cài các thư viện trong `requirements.txt`. Đảm bảo `FINAL_NOTEBOOK.ipynb`, `preprocessing.py` và `healthcare-dataset-stroke-data.csv` nằm cùng thư mục, sau đó chạy các cell theo thứ tự từ trên xuống dưới.
+- **macOS/Linux:**
+
+  ```bash
+  python3 --version
+  ```
+
+Nên sử dụng Python 3.14.0 để phù hợp với môi trường nhóm đã thực nghiệm.
+
+### Bước 3: Cài đặt thư viện
+
+Chạy lệnh tương ứng với hệ điều hành:
+
+- **Windows:**
+
+  ```powershell
+  py -m pip install --upgrade pip
+  py -m pip install -r requirements.txt
+  ```
+
+- **macOS/Linux:**
+
+  ```bash
+  python3 -m pip install --upgrade pip
+  python3 -m pip install -r requirements.txt
+  ```
+
+### Bước 4: Mở và chạy notebook
+
+Mở thư mục dự án bằng VS Code hoặc khởi động Jupyter Notebook/JupyterLab. Mở `FINAL_NOTEBOOK.ipynb`, chọn kernel Python đã cài các thư viện ở bước trên, sau đó chạy các cell theo thứ tự từ trên xuống dưới.
+
+Đảm bảo các tệp `FINAL_NOTEBOOK.ipynb`, `preprocessing.py` và `healthcare-dataset-stroke-data.csv` được giữ trong cùng thư mục dự án như cấu trúc repository. Lưu ý tên tệp và chữ hoa/chữ thường phải chính xác, đặc biệt trên macOS/Linux.
 
 ## 6. Các tệp đầu ra
 
